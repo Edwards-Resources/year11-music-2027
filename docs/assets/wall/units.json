@@ -1,5 +1,149 @@
 {
  "version": 1,
  "site": "y11-2027",
- "units": []
+ "units": [
+  {
+   "id": "y11-2027.term1",
+   "name": "Contexts of Music",
+   "words": [
+    {
+     "id": "y11-2027.term1.w.music-context",
+     "text": "Music context",
+     "element": "Music context",
+     "definition": "How the social, historical and cultural setting of music shapes its meaning.",
+     "listen": ""
+    },
+    {
+     "id": "y11-2027.term1.w.style",
+     "text": "Style",
+     "element": "Music context",
+     "definition": "The characteristic manner in which music is composed, performed or understood.",
+     "listen": ""
+    },
+    {
+     "id": "y11-2027.term1.w.genre",
+     "text": "Genre",
+     "element": "Music context",
+     "definition": "A category of music based on formal and cultural criteria.",
+     "listen": ""
+    },
+    {
+     "id": "y11-2027.term1.w.musical-conventions",
+     "text": "Musical conventions",
+     "element": "Music context",
+     "definition": "Established practices, norms and rules that govern a genre, culture or period.",
+     "listen": ""
+    },
+    {
+     "id": "y11-2027.term1.w.metre",
+     "text": "Metre",
+     "element": "Theoretical language",
+     "definition": "How the beat divides. In simple metre it divides into two, in compound metre into three.",
+     "listen": ""
+    },
+    {
+     "id": "y11-2027.term1.w.tonality",
+     "text": "Tonality",
+     "element": "Theoretical language",
+     "definition": "The pitch system a work is based on, including major, minor, modal and pentatonic.",
+     "listen": "Dreams, Lesson 3"
+    },
+    {
+     "id": "y11-2027.term1.w.chords-i-iv-v-and-vi",
+     "text": "Chords I, IV, V and vi",
+     "element": "Theoretical language",
+     "definition": "Tonic, subdominant, dominant and submediant. I is home and V pulls back to it.",
+     "listen": ""
+    },
+    {
+     "id": "y11-2027.term1.w.compositional-devices",
+     "text": "Compositional devices",
+     "element": "Compositional language",
+     "definition": "Rhythmic, melodic, harmonic, textural, structural and expressive techniques.",
+     "listen": ""
+    },
+    {
+     "id": "y11-2027.term1.w.ostinato",
+     "text": "Ostinato",
+     "element": "Compositional language",
+     "definition": "A short pattern repeated through a passage.",
+     "listen": "Ain't No Sunshine, Lesson 2"
+    },
+    {
+     "id": "y11-2027.term1.w.syncopation",
+     "text": "Syncopation",
+     "element": "Compositional language",
+     "definition": "Accents placed off the main beat.",
+     "listen": ""
+    },
+    {
+     "id": "y11-2027.term1.w.riff",
+     "text": "Riff",
+     "element": "Compositional language",
+     "definition": "A short, catchy repeated melodic or rhythmic idea.",
+     "listen": ""
+    },
+    {
+     "id": "y11-2027.term1.w.sequence",
+     "text": "Sequence",
+     "element": "Compositional language",
+     "definition": "A melodic idea repeated higher or lower.",
+     "listen": ""
+    },
+    {
+     "id": "y11-2027.term1.w.expressive-devices",
+     "text": "Expressive devices",
+     "element": "Compositional language",
+     "definition": "Dynamics, articulation, accent, phrasing and similar features.",
+     "listen": ""
+    },
+    {
+     "id": "y11-2027.term1.w.lead-sheet",
+     "text": "Lead sheet",
+     "element": "Notational language",
+     "definition": "Shows the melody, chord symbols and lyrics.",
+     "listen": ""
+    },
+    {
+     "id": "y11-2027.term1.w.guitar-tablature",
+     "text": "Guitar tablature",
+     "element": "Notational language",
+     "definition": "Shows which fret and string to play.",
+     "listen": ""
+    }
+   ],
+   "goals": [
+    {
+     "id": "y11-2027.term1.g.style-and-conventions",
+     "text": "I can name a work's style and genre and the conventions I hear.",
+     "detail": "You point to two conventions and explain one way context shapes the sound."
+    },
+    {
+     "id": "y11-2027.term1.g.device-by-ear",
+     "text": "I can name a compositional device by ear.",
+     "detail": "You use the correct term and explain its effect in one sentence."
+    },
+    {
+     "id": "y11-2027.term1.g.tonality-and-chords",
+     "text": "I can hear the tonality and the chords.",
+     "detail": "Major or minor, pentatonic or Aeolian, and a move from I to IV, V or vi."
+    },
+    {
+     "id": "y11-2027.term1.g.metre-and-rhythm",
+     "text": "I can tell simple from compound metre and write down a rhythm I hear.",
+     "detail": "You name the tempo as well."
+    },
+    {
+     "id": "y11-2027.term1.g.perform-in-style",
+     "text": "I can perform with technique that suits the style.",
+     "detail": "You make one clear expressive choice and act on feedback."
+    },
+    {
+     "id": "y11-2027.term1.g.develop-a-motif",
+     "text": "I can create a motif and develop it with a named device.",
+     "detail": "You save each version and note what you changed and what to try next."
+    }
+   ]
+  }
+ ]
 }
