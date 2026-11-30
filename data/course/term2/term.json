@@ -75,6 +75,9 @@
           "title": "Worked example",
           "text": "Take a two-bar rhythmic motif on a single pitch. Repeated, it is a riff. Moved up a third with the same rhythm, it is a variation. Split into two one-bar fragments passed between instruments, with the gap between them filled by new material, it is development. The listener can still hear the original motif inside the development, which is what makes it development rather than a new idea replacing the old one."
         }
+      ],
+      "posters": [
+        "compositional"
       ]
     },
     {
@@ -721,6 +724,9 @@
           "title": "Why this matters",
           "text": "Depth comes from how layers and harmony interact, not from volume. A dense, loud texture can feel shallow if every layer moves together; a quiet passage with a drone under a slowly shifting melody can feel deep because of the tension between what is static and what is moving."
         }
+      ],
+      "posters": [
+        "compositional"
       ]
     },
     {
@@ -946,7 +952,11 @@
         "Correctly use this term's vocabulary in the review quiz.",
         "Trace your own AT2 idea from its generating improvisation to the submitted piece."
       ],
-      "blocks": []
+      "blocks": [],
+      "posters": [
+        "context",
+        "compositional"
+      ]
     }
   ]
 }

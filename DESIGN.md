@@ -26,6 +26,7 @@ The data did not move. `data/course/` is read exactly as before and `build.py` h
 | `criteria`, `outcomes` | Success criteria, with the outcomes at the foot. Codes in full (`MU1-11L-01`), never shortened |
 | `steps` | In class, titled "This fortnight" |
 | `listening`, `listeningNote` | Listening side card beside In class. The work's name links to the lesson that teaches it; with no work it reads "Teacher's choice" |
+| `posters` (optional) | Posters side card under Listening: links to the DoE A3 posters (`context`, `compositional`), opening in a new tab. The addresses live in `POSTERS` in `build.py`, because data text can only link inside the site. On Lessons 1, 2, 9, 11, 12, 26, 32 and 50, from 30 November 2026 |
 | block `media` | Listen. Consecutive media blocks share one card. The brief's text before the first colon is the recording's name, the rest is its caption. A block with no brief says "Not sourced yet" |
 | block `table` | Compare. A table whose cells after the first column are all empty becomes a form to type into |
 | block `prose` titled "Worked example..." | Worked example, short form |

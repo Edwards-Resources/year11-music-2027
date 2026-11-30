@@ -162,6 +162,35 @@ def listening_card(site, course, works, lesson):
     return S.side_card("Listening", "listen", body)
 
 
+# The department's A3 posters for the 2025 syllabus. A lesson names the ones it
+# uses in its "posters" list; the addresses live here, not in data, because
+# data text can only ever link inside the site. They point at DoE's own files
+# (CC BY 4.0), so the department's logo is never copied into this repo. DoE
+# moves files without notice: check these still open each term.
+DOE = ("https://education.nsw.gov.au/content/dam/main-education/documents/"
+       "teaching-and-learning/curriculum/creative-arts/")
+POSTERS = {
+    "context": ("Music context and Music language", "5 pages",
+                DOE + "creative-arts-s6-music-1-music-context-language-infographic.pdf"),
+    "compositional": ("Compositional language: definitions and examples", "8 pages",
+                      DOE + "creative-arts-s6-music-1-compositional-language-infographic.pdf"),
+}
+
+
+def posters_card(lesson):
+    """Beside In class, under Listening. Each poster opens in a new tab, which
+    also gets it out of a Canvas frame."""
+    keys = lesson.get("posters") or []
+    if not keys:
+        return ""
+    lis = "".join(
+        f'<li><a href="{S.e(POSTERS[k][2])}" target="_blank" rel="noopener">{S.e(POSTERS[k][0])}</a>'
+        f'<br><span class="fine">PDF, {S.e(POSTERS[k][1])}</span></li>' for k in keys)
+    return S.side_card("Posters", "further",
+                       f'<ul class="plain">{lis}</ul>'
+                       '<p class="fine">© State of New South Wales (Department of Education), 2026. CC BY 4.0.</p>')
+
+
 def clip_of(b):
     """One media block as a clip. A media block has no title of its own, but its
     brief opens with the recording's name ("Mozart's Eine kleine Nachtmusik,
@@ -219,7 +248,7 @@ def build_lesson(site, course, term, lesson, works, current_no, is_home=False):
     it = S.intent(lesson["intention"], by_end=lesson["whatYouWillDo"], criteria=lesson["criteria"],
                   outcomes=lesson["outcomes"])
     secs = [S.steps(lesson["steps"], title="This fortnight",
-                    side=listening_card(site, course, works, lesson))]
+                    side=listening_card(site, course, works, lesson) + posters_card(lesson))]
     secs += lesson_sections(lesson["blocks"])
     body = S.lesson(hd, it, secs)
     if is_home:
