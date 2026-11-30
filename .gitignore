@@ -1,2 +1,6 @@
 .DS_Store
 __pycache__/
+
+# Bump It Up Wall class files hold real student names. Never commit one.
+# (assets/wall/units.json is built from course data and is fine.)
+*wall.json

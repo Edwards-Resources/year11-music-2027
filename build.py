@@ -318,6 +318,7 @@ def build_term(site, course, term, current_no, works):
     # The detail ends by saying the task is in Canvas, which the card already says.
     about = re.sub(r"\s*Full task[^.]*\.$", "", a.get("detail", ""))
     at = S.assessment(a["name"], due=a["when"], weighting=a.get("weighting", ""), about=about)
+    wg = S.words_goals(S.wall_live(term.get("wall")), brief="The wall in class tracks these all term.")
 
     pending = sum(1 for l in lessons if "blocks" not in l)
     note = ""
@@ -329,7 +330,7 @@ def build_term(site, course, term, current_no, works):
     sched = S.schedule(term_schedule(term, current_no, works), base=site["base"], label="Every lesson",
                        note=note)
 
-    return S.page(sh, title=term["name"], body=hd + up + at + sched,
+    return S.page(sh, title=term["name"], body=hd + up + wg + at + sched,
                   description=f"{term['name']}, lesson by lesson.",
                   crumbs=[("Home", "/"), (short, None)], nav_current=term["id"],
                   extras=works_card(site, course, works, None))
@@ -407,6 +408,12 @@ def main():
     pages += 1
 
     shutil.copytree(ASSETS, os.path.join(OUT, "assets"))
+    # The unit lists for the Bump It Up Wall's teacher window. Built even
+    # before the wall itself is on the site; it names no student.
+    key = shell_site(site, course)["key"]
+    write(["assets", "wall", "units.json"],
+          S.wall_json(key, [S.wall_unit(f'{key}.{t["id"]}', t["name"].split(": ", 1)[-1], S.wall_live(t.get("wall")))
+                            for t in terms]))
     open(os.path.join(OUT, ".nojekyll"), "w").close()
 
     unbuilt = sum(1 for t in terms for l in t["lessons"] if "blocks" not in l)
