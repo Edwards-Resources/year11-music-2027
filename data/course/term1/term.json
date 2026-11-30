@@ -11,6 +11,120 @@
   "weighting": "30%",
   "detail": "A Viva Voce with an aural focus and a short performance checkpoint. Presented live, recorded or written, student's choice. Full task and rubric are in Canvas."
  },
+ "wall": {
+  "draft": true,
+  "words": [
+   {
+    "element": "Music context",
+    "text": "Music context",
+    "definition": "How the social, historical and cultural setting of music shapes its meaning."
+   },
+   {
+    "element": "Music context",
+    "text": "Style",
+    "definition": "The characteristic manner in which music is composed, performed or understood."
+   },
+   {
+    "element": "Music context",
+    "text": "Genre",
+    "definition": "A category of music based on formal and cultural criteria."
+   },
+   {
+    "element": "Music context",
+    "text": "Musical conventions",
+    "definition": "Established practices, norms and rules that govern a genre, culture or period."
+   },
+   {
+    "element": "Theoretical language",
+    "text": "Metre",
+    "definition": "How the beat divides. In simple metre it divides into two, in compound metre into three."
+   },
+   {
+    "element": "Theoretical language",
+    "text": "Tonality",
+    "definition": "The pitch system a work is based on, including major, minor, modal and pentatonic.",
+    "listen": "Dreams, Lesson 3"
+   },
+   {
+    "element": "Theoretical language",
+    "text": "Chords I, IV, V and vi",
+    "definition": "Tonic, subdominant, dominant and submediant. I is home and V pulls back to it."
+   },
+   {
+    "element": "Compositional language",
+    "text": "Compositional devices",
+    "definition": "Rhythmic, melodic, harmonic, textural, structural and expressive techniques."
+   },
+   {
+    "element": "Compositional language",
+    "text": "Ostinato",
+    "definition": "A short pattern repeated through a passage.",
+    "listen": "Ain't No Sunshine, Lesson 2"
+   },
+   {
+    "element": "Compositional language",
+    "text": "Syncopation",
+    "definition": "Accents placed off the main beat."
+   },
+   {
+    "element": "Compositional language",
+    "text": "Riff",
+    "definition": "A short, catchy repeated melodic or rhythmic idea."
+   },
+   {
+    "element": "Compositional language",
+    "text": "Sequence",
+    "definition": "A melodic idea repeated higher or lower."
+   },
+   {
+    "element": "Compositional language",
+    "text": "Expressive devices",
+    "definition": "Dynamics, articulation, accent, phrasing and similar features."
+   },
+   {
+    "element": "Notational language",
+    "text": "Lead sheet",
+    "definition": "Shows the melody, chord symbols and lyrics."
+   },
+   {
+    "element": "Notational language",
+    "text": "Guitar tablature",
+    "definition": "Shows which fret and string to play."
+   }
+  ],
+  "goals": [
+   {
+    "id": "style-and-conventions",
+    "text": "I can name a work's style and genre and the conventions I hear.",
+    "detail": "You point to two conventions and explain one way context shapes the sound."
+   },
+   {
+    "id": "device-by-ear",
+    "text": "I can name a compositional device by ear.",
+    "detail": "You use the correct term and explain its effect in one sentence."
+   },
+   {
+    "id": "tonality-and-chords",
+    "text": "I can hear the tonality and the chords.",
+    "detail": "Major or minor, pentatonic or Aeolian, and a move from I to IV, V or vi."
+   },
+   {
+    "id": "metre-and-rhythm",
+    "text": "I can tell simple from compound metre and write down a rhythm I hear.",
+    "detail": "You name the tempo as well."
+   },
+   {
+    "id": "perform-in-style",
+    "text": "I can perform with technique that suits the style.",
+    "detail": "You make one clear expressive choice and act on feedback."
+   },
+   {
+    "id": "develop-a-motif",
+    "text": "I can create a motif and develop it with a named device.",
+    "detail": "You save each version and note what you changed and what to try next."
+   }
+  ]
+ },
  "outcomesReferenced": [
   [
    "MU1-11L-01",
