@@ -10,7 +10,7 @@
     "name": "AT3: Music in Focus",
     "when": "Term 3, Weeks 6–7",
     "weighting": "40%",
-    "detail": "Two parts: the written aural skills paper (20%) and a performance of your individual study piece (20%). Full task, the paper and the marking guidelines are in Canvas."
+    "detail": "The task has two parts, the written aural skills paper (20%) and a performance of your individual study piece (20%). The full task, the paper and the marking guidelines are in Canvas."
   },
   "lessonNumberStart": 33,
   "lessons": [
@@ -23,15 +23,15 @@
       "outcomes": [
         "MU1-11L-01"
       ],
-      "intention": "Define diegetic and non-diegetic music and tell them apart by ear. Explain the cue, spotting and sync points using two contrasting scenes, and understand the term's structure: taught core, individual study, examination.",
+      "intention": "Define diegetic and non-diegetic music and tell them apart by ear. Explain the cue, spotting and sync points using two contrasting scenes, and understand how the term is structured (taught core, individual study and examination).",
       "whatYouWillDo": "Classify music in a scene as diegetic or non-diegetic and point to one spotting or sync decision the composer made.",
       "listening": 13,
       "listeningNote": null,
       "steps": [
-        "Watch two contrasting scenes: one with clearly diegetic music (a source visible or implied in the world of the scene), one with clearly non-diegetic music.",
-        "Identify the cue's start and stop points in each scene and discuss why the composer chose those moments (spotting).",
+        "We watch two contrasting scenes. One has clearly diegetic music (a source visible or implied in the world of the scene) and the other has clearly non-diegetic music.",
+        "Find where the cue starts and stops in each scene and discuss why the composer chose those moments. That's called spotting.",
         "Find at least one sync point in each scene, where music and image line up precisely.",
-        "Well-formed dot points: diegetic or non-diegetic, and one spotting or sync decision, for each scene."
+        "For each scene, write well-formed dot points that say whether the music is diegetic or non-diegetic and name one spotting or sync decision."
       ],
       "criteria": [
         "Classify music in a scene as diegetic or non-diegetic.",
@@ -41,7 +41,7 @@
         {
           "type": "media",
           "embed": "cCEwUFtjAr4",
-          "brief": "Ennio Morricone's The Ecstasy of Gold, from The Good, the Bad and the Ugly: how screen music works, unit launch."
+          "brief": "Ennio Morricone's The Ecstasy of Gold, from The Good, the Bad and the Ugly: we launch the unit with this one to show how screen music works."
         },
         {
           "type": "table",
@@ -82,12 +82,12 @@
         {
           "type": "prose",
           "title": "Why this matters",
-          "text": "Screen music is written to do a job for the image, which makes it a different kind of listening from concert music. Every choice, from whether music plays at all to where it starts and stops, is a decision about what the audience should feel or understand at that exact moment."
+          "text": "Screen music is written to do a job for the image, so you listen to it differently from concert music. Every choice is a decision about what the audience should feel or understand at that exact moment, from whether music plays at all to where it starts and stops."
         },
         {
           "type": "prose",
           "title": "This term's structure",
-          "text": "Weeks 1 to 5 are the taught core (this document and its companions). Week 2 is where each student locks an individual study topic and a performance piece to represent it. Weeks 6 and 7 hold AT3, issued back in Term 2 Week 9. Weeks 8 to 10 are the planned handover into Year 12."
+          "text": "Weeks 1 to 5 are the taught core (this document and its companions). In Week 2 you lock in your individual study topic and a performance piece to represent it. AT3 runs in Weeks 6 and 7. It was issued back in Term 2 Week 9. Weeks 8 to 10 are the planned handover into Year 12."
         }
       ]
     },
@@ -105,10 +105,10 @@
       "listening": null,
       "listeningNote": null,
       "steps": [
-        "Play through the pieces shortlisted in Term 2 Week 9.",
-        "For each, identify the vocal or instrumental technique the style calls for (for example legato bowing, a specific articulation, a vocal belt or head-voice choice, a particular strumming or picking pattern).",
-        "Teacher advises on what is achievable well in the nine weeks available.",
-        "Logbook entry recording the candidate pieces played and the technical demands of each."
+        "Play through the pieces you shortlisted in Term 2 Week 9.",
+        "For each one, work out the vocal or instrumental technique the style calls for. It might be legato bowing, a specific articulation, a vocal belt or head-voice choice, or a particular strumming or picking pattern.",
+        "I'll give you advice on what you can do well in the nine weeks available.",
+        "Write a logbook entry recording the pieces you played and the technical demands of each."
       ],
       "criteria": [
         "Play through your candidate AT3 pieces.",
@@ -118,7 +118,7 @@
         {
           "type": "prose",
           "title": "Why this matters",
-          "text": "Screen repertoire spans a wide range of playing demands, from a single orchestral line to a fully produced song, and the technique a piece calls for is set by its style, not chosen by the performer. Playing through candidates now, with nine weeks of runway, means the technical demand of a piece is known before it is locked in."
+          "text": "Screen repertoire covers a wide range of playing demands, from a single orchestral line to a fully produced song. The style of a piece decides the technique it needs. If you play through your options now, with nine weeks to go, you'll know how demanding a piece is before you lock it in."
         }
       ]
     },
@@ -132,15 +132,15 @@
         "MU1-11L-01",
         "MU1-11L-02"
       ],
-      "intention": "Track one theme across a whole film and describe each transformation, and evaluate two appearances of the same theme, judging which one serves the scene better.",
+      "intention": "Track one theme across a whole film and describe each transformation. Evaluate two appearances of the same theme and judge which one serves the scene better.",
       "whatYouWillDo": "Describe what changed and what stayed constant in a theme's transformation, and back a judgement about which appearance serves its scene better with musical evidence.",
       "listening": 14,
       "listeningNote": null,
       "steps": [
-        "Track one theme across a whole film, or a long excerpt, noting every appearance.",
+        "Track one theme across a whole film, or a long excerpt, and note every time it appears.",
         "For each transformation, describe what changed, what stayed the same, and what the change tells the audience.",
-        "Compare two appearances of the same theme and judge, with evidence, which one better serves its scene.",
-        "Well-formed dot points recording the strongest transformation found and the judgement made about it."
+        "Compare two appearances of the same theme and use evidence to judge which one serves its scene better.",
+        "Write well-formed dot points on the strongest transformation you found and your judgement about it."
       ],
       "criteria": [
         "Describe what changed and what stayed constant in a theme's transformation.",
@@ -150,17 +150,17 @@
         {
           "type": "media",
           "embed": "CL_3mlOPnGI",
-          "brief": "Howard Shore's Concerning Hobbits, from The Fellowship of the Ring: leitmotif and thematic transformation."
+          "brief": "Howard Shore's Concerning Hobbits, from The Fellowship of the Ring: listen for leitmotif and thematic transformation."
         },
         {
           "type": "prose",
           "title": "Why this matters",
-          "text": "A theme carries story by being transformed, not repeated. Orchestral screen scoring meets the mandatory Western art music repertoire category here, in a screen context, so this topic serves both the focus area and that requirement."
+          "text": "A theme tells the story by changing each time it comes back. Orchestral screen scoring also covers the mandatory Western art music repertoire category in a screen context, so this topic counts for both the focus area and that requirement."
         },
         {
           "type": "prose",
           "title": "Worked example",
-          "text": "A character's theme first appears in a major key on solo horn, warm and open. Later, after that character is betrayed, the same melodic contour returns in a minor key, on strings, slower, with a dissonant accompaniment. The notes are recognisably the same shape; what changed (mode, instrumentation, tempo, harmony) tells the audience how the character or their situation has changed."
+          "text": "A character's theme first appears in a major key on solo horn, and it sounds warm and open. Later, after that character is betrayed, the same melodic contour comes back in a minor key on strings. It's slower and has a dissonant accompaniment. You can still recognise the shape of the notes. What changed (mode, instrumentation, tempo, harmony) tells the audience how the character or their situation has changed."
         }
       ]
     },
@@ -179,9 +179,9 @@
       "listening": null,
       "listeningNote": null,
       "steps": [
-        "Examine examples of each notation system in the concept table.",
-        "Follow a single cue in two of these systems at once (for example a lead sheet alongside a DAW piano roll), noting what each shows that the other does not.",
-        "Well-formed dot points: for the cue followed, one thing the first system showed and the second did not, and vice versa."
+        "Look at the examples of each notation system in the concept table.",
+        "Follow a single cue in two of these systems at once, for example a lead sheet next to a DAW piano roll. Note what each one shows that the other doesn't.",
+        "For the cue you followed, write well-formed dot points on one thing the first system showed that the second didn't, and one thing the second showed that the first didn't."
       ],
       "criteria": [
         "Follow a cue in two different notation systems.",
@@ -221,7 +221,7 @@
         {
           "type": "prose",
           "title": "Why this matters",
-          "text": "Each notation system shows something the others hide. A cue sheet shows timing but not pitch; a lead sheet shows harmony but not exact orchestration; a click map shows tempo but nothing musical at all. Reading screen music fluently means knowing which system to reach for."
+          "text": "Each notation system shows something the others hide. A cue sheet shows timing but not pitch. A lead sheet shows harmony but not the exact orchestration. A click map shows the tempo and no other musical information. To read screen music fluently you need to know which system to reach for."
         }
       ]
     },
@@ -240,9 +240,9 @@
       "listening": 15,
       "listeningNote": null,
       "steps": [
-        "Listen to excerpts representing at least two of the four approaches in the concept table, from different eras where possible.",
-        "For each, identify features that point to the technology or performing media used to make it.",
-        "Account for the sound of one excerpt's period from the technology available to it, in well-formed dot points."
+        "Listen to excerpts from at least two of the four approaches in the concept table, from different eras where possible.",
+        "For each one, pick out features that point to the technology or performing media used to make it.",
+        "Write well-formed dot points explaining how the technology available at the time accounts for the sound of one excerpt."
       ],
       "criteria": [
         "Identify features in a screen score that point to its scoring approach.",
@@ -252,7 +252,7 @@
         {
           "type": "media",
           "embed": "lV8xJZST55g",
-          "brief": "Vangelis' Main Titles, from Blade Runner: electronic and hybrid screen scoring."
+          "brief": "Vangelis' Main Titles, from Blade Runner: listen for electronic and hybrid screen scoring."
         },
         {
           "type": "media"
@@ -286,7 +286,7 @@
         {
           "type": "prose",
           "title": "Why this matters",
-          "text": "This reinforces the electronic music repertoire category met in Term 2, now in a screen context. What a score can sound like depends on what was available to make it: a synthesiser-heavy score from the 1980s sounds the way it does partly because of what technology existed then, not only because of the composer's taste."
+          "text": "We met the electronic music repertoire category in Term 2, and this lesson comes back to it in a screen context. What a score can sound like depends on what was available to make it. A synthesiser-heavy score from the 1980s sounds the way it does partly because of the composer's taste and partly because of the technology that existed then."
         }
       ]
     },
@@ -300,15 +300,15 @@
         "MU1-11C-01",
         "MU1-11C-02"
       ],
-      "intention": "Create original material or arrange existing repertoire to score a short scene, and set sync points deliberately, rather than by accident.",
+      "intention": "Create original material or arrange existing repertoire to score a short scene, and set the sync points deliberately.",
       "whatYouWillDo": "Score a short scene to sync points you set yourself, and explain in the log how the music serves those points.",
       "listening": null,
       "listeningNote": null,
       "steps": [
-        "Select a 30 to 60 second scene (silent, or with dialogue but no existing score).",
-        "Set the scene's sync points: the moments where music should land precisely on an action or a cut.",
-        "Create original material, or arrange existing repertoire, to score the scene, working to those sync points. flat.io or a DAW, whichever fits the intent.",
-        "Composition log entry, continuing from Term 2, documenting the sync points chosen and how the music serves them."
+        "Choose a 30 to 60 second scene that's silent, or has dialogue but no existing score.",
+        "Set the scene's sync points. These are the moments where the music should land exactly on an action or a cut.",
+        "Create original material, or arrange existing repertoire, to score the scene to those sync points. Use flat.io or a DAW, whichever suits what you're going for.",
+        "Write a composition log entry, carrying on from Term 2, that documents the sync points you chose and how the music serves them."
       ],
       "criteria": [
         "Score a short scene to sync points you set yourself.",
@@ -318,7 +318,7 @@
         {
           "type": "prose",
           "title": "Why this matters",
-          "text": "Writing to picture is composing under someone else's constraints: the scene sets the timing, the mood and the moments that need a musical hit, and the composer's job is to serve those constraints, not override them."
+          "text": "Writing to picture means composing under someone else's constraints. The scene sets the timing, the mood and the moments that need a musical hit. Your job as the composer is to serve those constraints."
         }
       ]
     },
@@ -336,10 +336,10 @@
       "listening": 17,
       "listeningNote": null,
       "steps": [
-        "Study at least one non-Western screen tradition, chosen with attention to cultural protocols where relevant.",
+        "Study at least one non-Western screen tradition. When you choose it, pay attention to any cultural protocols that are relevant.",
         "Identify its musical features (instrumentation, scale or mode use, rhythmic approach, structure) on its own terms.",
-        "Identify its stylistic conventions: what a scene in that tradition is expected to sound like, and why.",
-        "Well-formed dot points describing one feature and one convention of the tradition studied."
+        "Identify its stylistic conventions. What is a scene in that tradition expected to sound like, and why?",
+        "Write well-formed dot points describing one feature and one convention of the tradition you studied."
       ],
       "criteria": [
         "Describe a feature and a convention of a non-Western screen tradition, in its own terms, without comparing it to orchestral scoring as the default."
@@ -348,17 +348,17 @@
         {
           "type": "media",
           "embed": "T8JdWs3jtcs",
-          "brief": "Ryuichi Sakamoto's Merry Christmas, Mr Lawrence: screen music beyond Hollywood."
+          "brief": "Ryuichi Sakamoto's Merry Christmas, Mr Lawrence: this is screen music from beyond Hollywood."
         },
         {
           "type": "media",
           "embed": "VdfgiEQeceM",
-          "brief": "Hildur Guðnadóttir's Bathroom Dance, from Joker: a second, contrasting beyond-Hollywood score."
+          "brief": "Hildur Guðnadóttir's Bathroom Dance, from Joker: another beyond-Hollywood score that contrasts with the first one."
         },
         {
           "type": "prose",
           "title": "Why this matters",
-          "text": "This meets the mandatory global music culture repertoire category in a screen context. Every screen tradition has conventions of its own; judging a non-Western screen tradition by how closely it resembles orchestral Hollywood scoring misreads it rather than analyses it."
+          "text": "This lesson covers the mandatory global music culture repertoire category in a screen context. Every screen tradition has its own conventions. If you judge a non-Western screen tradition by how much it sounds like orchestral Hollywood scoring, you'll misread it."
         }
       ]
     },
@@ -376,10 +376,10 @@
       "listening": null,
       "listeningNote": null,
       "steps": [
-        "Identify the interpretative decisions available in the AT3 piece: tempo, dynamics, articulation, rubato, and any cuts.",
-        "Make a decision on each, and record the reasoning for each in writing: what in the style, the notation, or the screen context supports it.",
+        "Identify the interpretative decisions you can make in the AT3 piece. You'll be deciding on tempo, dynamics, articulation, rubato and any cuts.",
+        "Make a decision on each and write down your reasoning. What in the style, the notation or the screen context supports it?",
         "Rehearse the piece with these decisions applied.",
-        "Logbook entry recording the decisions and their justification."
+        "Write a logbook entry recording your decisions and the justification for each."
       ],
       "criteria": [
         "Make and justify at least three interpretative decisions on your AT3 piece, each tied to stylistic analysis, performance directions or the screen context."
@@ -388,7 +388,7 @@
         {
           "type": "prose",
           "title": "Why this matters",
-          "text": "Interpretation is a set of decisions that can be defended, not a feeling that arrives unexplained. Tempo, dynamics, articulation, rubato and cuts each change what a performance says, and a strong performer can say why each choice was made."
+          "text": "Interpretation is a set of decisions you can defend. Tempo, dynamics, articulation, rubato and cuts each change what a performance says. A good performer can tell you why they made each choice."
         }
       ]
     },
@@ -401,15 +401,15 @@
       "outcomes": [
         "MU1-11C-01"
       ],
-      "intention": "Generate and refine material by improvising over the Week 3 scene under changed conditions, and keep the takes that changed the meaning of the image, logging why.",
+      "intention": "Generate and refine material by improvising over the Week 3 scene under changed conditions. Keep the takes that changed the meaning of the image and log why.",
       "whatYouWillDo": "Record improvised takes on the Week 3 scene under changed conditions, and explain in the log which take changed the scene's meaning and how.",
       "listening": null,
       "listeningNote": null,
       "steps": [
-        "Return to the Week 3 scene and its scored material.",
-        "Improvise over the scene under a changed condition: a different tempo, a different instrument, or a different emotional brief.",
-        "Record each take and compare against the Week 3 version: did the meaning of the scene change?",
-        "Keep the takes that changed the scene's meaning and log why, including takes that were rejected."
+        "Go back to the Week 3 scene and the material you scored for it.",
+        "Improvise over the scene with one condition changed. Try a different tempo, a different instrument or a different emotional brief.",
+        "Record each take and compare it with the Week 3 version. Did the meaning of the scene change?",
+        "Keep the takes that changed the scene's meaning and log why. Log the takes you rejected too."
       ],
       "criteria": [
         "Record improvised takes on the Week 3 scene under changed conditions.",
@@ -419,7 +419,7 @@
         {
           "type": "prose",
           "title": "Why this matters",
-          "text": "Experiment shows what a musical choice actually does to a scene. Changing tempo, instrument or emotional brief on the same scene reveals, by direct comparison, how much of a scene's meaning is being carried by the music rather than the image alone."
+          "text": "Experimenting shows you what a musical choice does to a scene. When you change the tempo, instrument or emotional brief on the same scene, you can compare the takes directly and hear how much of the scene's meaning the music is carrying."
         }
       ]
     },
@@ -433,35 +433,35 @@
         "MU1-11L-01",
         "MU1-11L-02"
       ],
-      "intention": "Evaluate two treatments of the same material, including one Australian screen work, and judge which treatment better serves the scene's intent, backed with musical evidence.",
-      "whatYouWillDo": "State a judgement about which of two treatments better serves a scene, and back it with specific musical evidence rather than a stated preference alone.",
+      "intention": "Evaluate two treatments of the same material, including one Australian screen work. Judge which treatment better serves the scene's intent and back it with musical evidence.",
+      "whatYouWillDo": "State a judgement about which of two treatments better serves a scene, and back it with specific musical evidence. A stated preference on its own isn't enough.",
       "listening": 20,
       "listeningNote": null,
       "steps": [
-        "Watch two treatments of the same scene or material, including at least one Australian screen work.",
+        "Watch two treatments of the same scene or material. At least one has to be an Australian screen work.",
         "Identify specific musical differences between the two treatments (instrumentation, harmony, tempo, dynamics, use of theme).",
-        "Reach a judgement on which treatment better serves the scene's intent.",
-        "Back the judgement with musical evidence in well-formed dot points, using the evaluate rung's language: a stated judgement, then the evidence for it."
+        "Decide which treatment better serves the scene's intent.",
+        "Back your judgement with musical evidence in well-formed dot points. Use the language of the evaluate rung, stating your judgement first and then the evidence for it."
       ],
       "criteria": [
         "State a judgement about which of two treatments better serves a scene.",
-        "Back it with specific musical evidence rather than a stated preference alone."
+        "Back it with specific musical evidence. A stated preference on its own isn't enough."
       ],
       "blocks": [
         {
           "type": "media",
           "embed": "2rbvdXryVlI",
-          "brief": "Nigel Westlake's main theme from Babe: the same scene scored two ways, and an Australian work."
+          "brief": "Nigel Westlake's main theme from Babe: we hear the same scene scored two ways, and this one is an Australian work."
         },
         {
           "type": "media",
           "embed": "3vipdmXX8CI",
-          "brief": "Saint-Saëns' Organ Symphony finale: Westlake's Babe score quotes this at its climax; hear the source before the quotation."
+          "brief": "Saint-Saëns' Organ Symphony finale: Westlake's Babe score quotes this at its climax. Hear the source before you hear the quotation."
         },
         {
           "type": "prose",
           "title": "Why this matters",
-          "text": "This is the evaluate rung of the ALARM ladder, which Year 11 owns. A judgement is only worth the evidence behind it: 'better' has to be argued from specific musical features and what the scene needs, not asserted as a preference."
+          "text": "This is the evaluate rung of the ALARM ladder, which Year 11 owns. A judgement is only worth the evidence behind it. If you say one treatment is 'better', argue it from specific musical features and what the scene needs."
         }
       ]
     },
@@ -481,9 +481,9 @@
       "listeningNote": null,
       "steps": [
         "Record a full run-through of the AT3 piece.",
-        "Compare the recording against a professional recording of the same or a stylistically similar work, identifying specific differences.",
-        "Adjust the performance based on what the comparison reveals.",
-        "Where the piece calls for it, expand the material (an added introduction, an improvised link, or a repeat treated differently) and log the decision."
+        "Compare your recording with a professional recording of the same work or a stylistically similar one, and note the specific differences.",
+        "Adjust your performance based on what the comparison shows.",
+        "If the piece calls for it, expand the material (an added introduction, an improvised link, or a repeat treated differently) and log your decision."
       ],
       "criteria": [
         "Compare a recording of your AT3 piece against a professional recording.",
@@ -493,7 +493,7 @@
         {
           "type": "prose",
           "title": "Why this matters",
-          "text": "Hearing yourself back is the fastest form of feedback available: a recording exposes gaps between what a performer intends and what actually happens that are hard to notice while playing."
+          "text": "Hearing yourself back is the fastest feedback you can get. A recording shows the gaps between what you meant to do and what actually happened, and those gaps are hard to notice while you're playing."
         }
       ]
     },
@@ -512,10 +512,10 @@
       "listening": null,
       "listeningNote": null,
       "steps": [
-        "Research the composer, sub-genre or tradition confirmed in Week 2, using reliable sources.",
+        "Research the composer, sub-genre or tradition you confirmed in Week 2, using reliable sources.",
         "Identify specific musical features of its repertoire and compare them against the term's taught core (leitmotif, notation, scoring technology, cultural tradition).",
-        "Draft interpretative observations, each backed by a named musical feature, ready for the teacher conference.",
-        "Teacher conference: check that each observation is defensible with evidence, not only asserted."
+        "Draft your interpretative observations and back each one with a named musical feature. Bring them to your conference with me.",
+        "In the conference we check that you can back each observation with evidence."
       ],
       "criteria": [
         "State an observation about your individual study topic.",
@@ -525,7 +525,7 @@
         {
           "type": "prose",
           "title": "How the session runs",
-          "text": "Independent research is defended the same way class analysis is: an observation is only useful if it can be backed with a specific musical feature, named and located in the repertoire. This is a working session with a teacher conference for each student, not a free research period."
+          "text": "You defend independent research the same way as class analysis. An observation is only useful if you can back it with a specific musical feature, named and located in the repertoire. This is a working session, and I'll have a conference with each of you during it."
         }
       ]
     },
@@ -544,10 +544,10 @@
       "listening": null,
       "listeningNote": null,
       "steps": [
-        "Review the research and analysis from the previous session.",
-        "Identify at least one specific way the study changed an interpretative decision about the AT3 performance piece.",
-        "Write the composition log entry: what the study found, and what it changed about how the piece is played.",
-        "Peer check: can a classmate follow the connection between the finding and the change from the log entry alone?"
+        "Look back over your research and analysis from last session.",
+        "Find at least one specific way the study changed an interpretative decision about your AT3 performance piece.",
+        "Write the composition log entry. Say what the study found and what it changed about how you play the piece.",
+        "Swap with a classmate. Can they follow the link between your finding and the change from the log entry alone?"
       ],
       "criteria": [
         "State what your individual study found.",
@@ -557,7 +557,7 @@
         {
           "type": "prose",
           "title": "Why this matters",
-          "text": "Documentation makes a decision visible to somebody else. The log entry here is not a summary of what was found; it records what the study changed about how the student actually plays the piece."
+          "text": "Writing a decision down lets somebody else see it. This log entry records what the study changed about how you play the piece. Don't just summarise what you found."
         }
       ]
     },
@@ -575,10 +575,10 @@
       "listening": null,
       "listeningNote": null,
       "steps": [
-        "Each student gives a short, informal presentation on what their individual study found.",
-        "Presentations connect a specific musical feature to the interpretative decision it produced, matching the composition log entry from Week 6.",
-        "Class discussion: what made the strongest presentations easy to follow?",
-        "Teacher notes evidence of each student's spoken musicology for the on-balance judgement."
+        "Each of you gives a short, informal presentation on what your individual study found.",
+        "In your presentation, connect a specific musical feature to the interpretative decision it produced. This should match your composition log entry from Week 6.",
+        "As a class we discuss what made the best presentations easy to follow.",
+        "I note evidence of your spoken musicology for the on-balance judgement."
       ],
       "criteria": [
         "Present your individual study's finding and the interpretative decision it produced, in a way a classmate could follow."
@@ -587,7 +587,7 @@
         {
           "type": "prose",
           "title": "Why this matters",
-          "text": "Speaking about music is a skill that needs practice like any other. This is low stakes and unmarked, but it is the first rehearsal of exactly the spoken format the Year 12 musicology viva voce elective requires, so it is worth taking seriously even without a mark attached."
+          "text": "Speaking about music takes practice like any other skill. This one is low stakes and unmarked. It's also your first rehearsal of the spoken format the Year 12 musicology viva voce elective requires, so take it seriously."
         }
       ]
     },
@@ -605,10 +605,10 @@
       "listening": null,
       "listeningNote": null,
       "steps": [
-        "Return AT3 Part A with rubric feedback through Canvas.",
-        "Sort personal errors by question and by musical element (rhythm, harmony, melody, texture, structure, expression).",
-        "Identify the two features most often missed, individually.",
-        "Class re-teaches the item most students missed, drawn from the whole cohort's error pattern."
+        "I hand back AT3 Part A with rubric feedback through Canvas.",
+        "Sort your own errors by question and by musical element (rhythm, harmony, melody, texture, structure, expression).",
+        "On your own, work out the two features you miss most often.",
+        "As a class we re-teach the item most of you missed, based on the error pattern across the whole cohort."
       ],
       "criteria": [
         "Name the two features of aural analysis you most often miss, sorted from your own AT3 Part A error analysis."
@@ -617,7 +617,7 @@
         {
           "type": "prose",
           "title": "Why this matters",
-          "text": "An error analysis is worth more than a mark. Returning a mark alone tells a student how they did; sorting errors by question and by musical element tells them specifically what to fix, which is what actually improves the next attempt."
+          "text": "An error analysis is worth more than a mark. A mark on its own tells you how you went. Sorting your errors by question and by musical element tells you exactly what to fix, and that's what improves your next attempt."
         }
       ]
     },
@@ -636,8 +636,8 @@
       "listening": null,
       "listeningNote": null,
       "steps": [
-        "Return to the material developed across Weeks 3 and 4 (the scored scene and the improvised experiments).",
-        "Complete a short screen cue, composed or arranged, that resolves into a finished piece rather than a fragment.",
+        "Go back to the material you developed in Weeks 3 and 4 (the scored scene and the improvised experiments).",
+        "Complete a short screen cue, composed or arranged, that resolves into a finished piece.",
         "Write a log entry linking specific compositional decisions to specific moments in the scene.",
         "Submit the cue with its log entry."
       ],
@@ -648,7 +648,7 @@
         {
           "type": "prose",
           "title": "Why this matters",
-          "text": "This completes the Creating and composing content for the focus area. A cue is a complete piece of writing, however short: it has to serve its scene from start to finish, not just demonstrate a technique in isolation."
+          "text": "This finishes the Creating and composing content for the focus area. Even a short cue is a complete piece of writing, so it has to serve its scene from start to finish."
         }
       ]
     },
@@ -666,10 +666,10 @@
       "listening": null,
       "listeningNote": null,
       "steps": [
-        "Introduce the three Year 12 focus areas: Music of the last 25 years (Australian focus), Music across cultures, traditions and time, and Music for screen, stage and story.",
-        "Walk through the concept table: the four HSC products and their marks.",
-        "Each student maps this year's work (AT2 composition, AT3 performance and individual study, logbook evidence) onto the HSC product it could feed into.",
-        "Well-formed dot points: one HSC product, and the piece of this year's work that could grow into it."
+        "We meet the three Year 12 focus areas. They are Music of the last 25 years (Australian focus), Music across cultures, traditions and time, and Music for screen, stage and story.",
+        "We walk through the concept table, which shows the four HSC products and their marks.",
+        "Map this year's work (AT2 composition, AT3 performance and individual study, logbook evidence) onto the HSC product it could feed into.",
+        "Write well-formed dot points naming one HSC product and the piece of this year's work that could grow into it."
       ],
       "criteria": [
         "Name the four HSC products and their marks.",
@@ -710,7 +710,7 @@
         {
           "type": "prose",
           "title": "Why this matters",
-          "text": "Year 12 is built on what Year 11 has already produced. The AT2 composition, the AT3 individual study and performance, and every logbook and log entry this year are not separate from the HSC; they are the raw material the four HSC products will be built from."
+          "text": "Year 12 builds on what you've already made in Year 11. Your AT2 composition, your AT3 individual study and performance, and every logbook and log entry this year are the raw material for the four HSC products."
         }
       ]
     },
@@ -729,9 +729,9 @@
       "listening": null,
       "listeningNote": null,
       "steps": [
-        "Short quiz on this unit's vocabulary (diegetic and non-diegetic, cue, spotting, sync point, leitmotif, notation systems) and the year's Music language.",
-        "First listen to a work from Music of the last 25 years (Australian focus), the Year 12 focus area taught first from Term 4, without formal analysis.",
-        "Class discussion: what do students already notice, using this year's vocabulary, without being asked to?"
+        "Do a short quiz on this unit's vocabulary (diegetic and non-diegetic, cue, spotting, sync point, leitmotif, notation systems) and the year's Music language.",
+        "We have a first listen to a work from Music of the last 25 years (Australian focus), the Year 12 focus area we teach first from Term 4. Just listen for now. We won't do any formal analysis yet.",
+        "We discuss what you already notice using this year's vocabulary, without being asked to."
       ],
       "criteria": [
         "Correctly use this unit's vocabulary in the review quiz.",
@@ -741,7 +741,7 @@
         {
           "type": "prose",
           "title": "Why this matters",
-          "text": "Accurate vocabulary is what makes analysis fast under examination conditions: naming a feature precisely, on the first attempt, saves time that a vague description costs. The first Year 12 listen, unmarked, previews the focus area taught first from Term 4."
+          "text": "Accurate vocabulary makes your analysis faster under examination conditions. If you name a feature precisely the first time, you don't lose time on a vague description. The first Year 12 listen isn't marked. It gives you a preview of the focus area we teach first in Term 4."
         }
       ],
       "posters": [

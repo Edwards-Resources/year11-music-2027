@@ -3,13 +3,13 @@
   "name": "Preliminary Music 1",
   "wordmark": "Preliminary Music 1",
   "year": "2027",
-  "blurb": "The Year 11 Music 1 course, one release per term, twenty works across the year.",
+  "blurb": "The Year 11 Music 1 course. It comes out one term at a time, and we study twenty works across the year.",
   "terms": [
     "term1",
     "term2",
     "term3"
   ],
-  "canvasNote": "Assessment, submissions and marks stay in Canvas.",
+  "canvasNote": "Your assessment tasks, submissions and marks are on Canvas.",
   "canvasUrl": null,
   "totalLessons": 50,
   "currentLesson": 1

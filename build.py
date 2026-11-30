@@ -318,7 +318,7 @@ def build_term(site, course, term, current_no, works):
     # The detail ends by saying the task is in Canvas, which the card already says.
     about = re.sub(r"\s*Full task[^.]*\.$", "", a.get("detail", ""))
     at = S.assessment(a["name"], due=a["when"], weighting=a.get("weighting", ""), about=about)
-    wg = S.words_goals(S.wall_live(term.get("wall")), brief="The wall in class tracks these all term.")
+    wg = S.words_goals(S.wall_live(term.get("wall")), brief="We track these on the wall in class all term.")
 
     pending = sum(1 for l in lessons if "blocks" not in l)
     note = ""
@@ -359,7 +359,7 @@ def build_works(site, course, works, current_no, current_work):
                          "state": "now" if w["no"] == current_work else None,
                          "href": f'/{t["id"]}/{w["lesson"]}/' if w.get("lesson") else None})
         groups.append((f'{term_short(t)}: {t["focusArea"]}', rows))
-    hd = S.head("Twenty works, one year", kicker="The Works",
+    hd = S.head("The twenty works for the year", kicker="The Works",
                 meta="Ordered by the week each one is taught")
     body = hd + S.schedule(groups, base=site["base"], label="The archive")
     return S.page(shell_site(site, course), title="The Works", body=body,
