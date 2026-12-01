@@ -143,7 +143,203 @@
      "text": "I can create a motif and develop it with a named device.",
      "detail": "You save each version and note what you changed and what to try next."
     }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Style, genre and conventions",
+     "cues": [
+      {
+       "id": "y11-2027.term1.w.style",
+       "to": "met_it"
+      },
+      {
+       "id": "y11-2027.term1.w.genre",
+       "to": "met_it"
+      },
+      {
+       "id": "y11-2027.term1.w.musical-conventions",
+       "to": "met_it"
+      },
+      {
+       "id": "y11-2027.term1.g.style-and-conventions",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Compositional devices",
+     "cues": [
+      {
+       "id": "y11-2027.term1.w.compositional-devices",
+       "to": "met_it"
+      },
+      {
+       "id": "y11-2027.term1.w.ostinato",
+       "to": "met_it"
+      },
+      {
+       "id": "y11-2027.term1.w.syncopation",
+       "to": "met_it"
+      },
+      {
+       "id": "y11-2027.term1.g.device-by-ear",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Tonality by ear: pentatonic, major, minor, Aeolian",
+     "cues": [
+      {
+       "id": "y11-2027.term1.w.tonality",
+       "to": "met_it"
+      },
+      {
+       "id": "y11-2027.term1.g.tonality-and-chords",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Harmony by ear: chords I, IV, V and vi",
+     "cues": [
+      {
+       "id": "y11-2027.term1.w.chords-i-iv-v-and-vi",
+       "to": "met_it"
+      },
+      {
+       "id": "y11-2027.term1.g.tonality-and-chords",
+       "to": "hear_it"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Motifs and development in the DAW",
+     "cues": [
+      {
+       "id": "y11-2027.term1.w.riff",
+       "to": "met_it"
+      },
+      {
+       "id": "y11-2027.term1.w.sequence",
+       "to": "met_it"
+      },
+      {
+       "id": "y11-2027.term1.g.develop-a-motif",
+       "to": "met_it"
+      },
+      {
+       "id": "y11-2027.term1.w.compositional-devices",
+       "to": "explain_it"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title": "Interpreting music in context",
+     "cues": [
+      {
+       "id": "y11-2027.term1.w.music-context",
+       "to": "met_it"
+      },
+      {
+       "id": "y11-2027.term1.w.musical-conventions",
+       "to": "explain_it"
+      },
+      {
+       "id": "y11-2027.term1.g.style-and-conventions",
+       "to": "hear_it"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "title": "Performance: technique and expression for style",
+     "cues": [
+      {
+       "id": "y11-2027.term1.w.expressive-devices",
+       "to": "met_it"
+      },
+      {
+       "id": "y11-2027.term1.g.perform-in-style",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "title": "Technologies and the development of styles",
+     "cues": [
+      {
+       "id": "y11-2027.term1.w.music-context",
+       "to": "explain_it"
+      },
+      {
+       "id": "y11-2027.term1.w.style",
+       "to": "explain_it"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "title": "Notation in context: lead sheets, tab, drum and staff",
+     "cues": [
+      {
+       "id": "y11-2027.term1.w.lead-sheet",
+       "to": "met_it"
+      },
+      {
+       "id": "y11-2027.term1.w.guitar-tablature",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "title": "Aural and theory drills: metre, tempo and rhythm",
+     "cues": [
+      {
+       "id": "y11-2027.term1.w.metre",
+       "to": "met_it"
+      },
+      {
+       "id": "y11-2027.term1.g.metre-and-rhythm",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "title": "Unit review and vocabulary check",
+     "cues": [
+      {
+       "id": "y11-2027.term1.w.style",
+       "to": "own_it"
+      },
+      {
+       "id": "y11-2027.term1.w.musical-conventions",
+       "to": "own_it"
+      },
+      {
+       "id": "y11-2027.term1.g.style-and-conventions",
+       "to": "explain_it"
+      },
+      {
+       "id": "y11-2027.term1.g.device-by-ear",
+       "to": "explain_it"
+      }
+     ]
+    }
    ]
   }
- ]
+ ],
+ "current": {
+  "unit": "y11-2027.term1",
+  "lesson": 1
+ }
 }

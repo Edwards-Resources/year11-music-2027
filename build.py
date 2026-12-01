@@ -236,6 +236,17 @@ def lesson_sections(blocks):
     return secs
 
 
+def wall_uid(site, course, term):
+    return f'{shell_site(site, course)["key"]}.{term["id"]}'
+
+
+def lesson_cues(site, course, term, lesson):
+    """The lesson's bump cues, checked against the term's wall list (draft or
+    not). The build stops on a cue naming a word or goal the list lacks."""
+    return S.wall_cues(wall_uid(site, course, term), term.get("wall"), lesson.get("wall"),
+                       where=f'lesson {lesson["number"]:02d}')
+
+
 def build_lesson(site, course, term, lesson, works, current_no, is_home=False):
     sh = shell_site(site, course)
     base = site["base"]
@@ -250,7 +261,8 @@ def build_lesson(site, course, term, lesson, works, current_no, is_home=False):
     secs = [S.steps(lesson["steps"], title="This fortnight",
                     side=listening_card(site, course, works, lesson) + posters_card(lesson))]
     secs += lesson_sections(lesson["blocks"])
-    body = S.lesson(hd, it, secs)
+    today = S.wall_today(lesson_cues(site, course, term, lesson)) if S.wall_cues_live(term.get("wall")) else ""
+    body = S.lesson(hd, it, secs, today=today)
     if is_home:
         body += (f'<p class="btns permalink"><a class="btn btn-quiet int" href="{base}/{term["id"]}/{n}/">'
                  f'Open Lesson {n} on its own page</a></p>')
@@ -410,10 +422,16 @@ def main():
     shutil.copytree(ASSETS, os.path.join(OUT, "assets"))
     # The unit lists for the Bump It Up Wall's teacher window. Built even
     # before the wall itself is on the site; it names no student.
+    # Every lesson's cues are checked here, gated or not, so a dead cue fails
+    # the build even while the cues are still drafts.
     key = shell_site(site, course)["key"]
+    units = []
+    for t in terms:
+        cued = [(l["number"], l["title"], lesson_cues(site, course, t, l)) for l in t["lessons"]]
+        units.append(S.wall_unit(wall_uid(site, course, t), t["name"].split(": ", 1)[-1], S.wall_live(t.get("wall")),
+                                 lessons=cued if S.wall_cues_live(t.get("wall")) else None))
     write(["assets", "wall", "units.json"],
-          S.wall_json(key, [S.wall_unit(f'{key}.{t["id"]}', t["name"].split(": ", 1)[-1], S.wall_live(t.get("wall")))
-                            for t in terms]))
+          S.wall_json(key, units, current={"unit": wall_uid(site, course, current_term), "lesson": current_no}))
     open(os.path.join(OUT, ".nojekyll"), "w").close()
 
     unbuilt = sum(1 for t in terms for l in t["lessons"] if "blocks" not in l)

@@ -230,6 +230,24 @@
    ],
    "posters": [
     "context"
+   ],
+   "wall": [
+    {
+     "item": "Style",
+     "to": "met_it"
+    },
+    {
+     "item": "Genre",
+     "to": "met_it"
+    },
+    {
+     "item": "Musical conventions",
+     "to": "met_it"
+    },
+    {
+     "item": "style-and-conventions",
+     "to": "met_it"
+    }
    ]
   },
   {
@@ -333,6 +351,24 @@
    ],
    "posters": [
     "compositional"
+   ],
+   "wall": [
+    {
+     "item": "Compositional devices",
+     "to": "met_it"
+    },
+    {
+     "item": "Ostinato",
+     "to": "met_it"
+    },
+    {
+     "item": "Syncopation",
+     "to": "met_it"
+    },
+    {
+     "item": "device-by-ear",
+     "to": "met_it"
+    }
    ]
   },
   {
@@ -411,6 +447,16 @@
      "title": "Where this fits",
      "text": "This is the first step of the Year 11 aural progression. Contexts of music covers pentatonic, major, minor and Aeolian. Dorian, Lydian and Mixolydian come later in the Creative practice unit."
     }
+   ],
+   "wall": [
+    {
+     "item": "Tonality",
+     "to": "met_it"
+    },
+    {
+     "item": "tonality-and-chords",
+     "to": "met_it"
+    }
    ]
   },
   {
@@ -479,6 +525,16 @@
      "title": "Where this fits",
      "text": "Chords ii and V7 belong to the next focus area (Creative practice). Stay with I, IV, V and vi for now."
     }
+   ],
+   "wall": [
+    {
+     "item": "Chords I, IV, V and vi",
+     "to": "met_it"
+    },
+    {
+     "item": "tonality-and-chords",
+     "to": "hear_it"
+    }
    ]
   },
   {
@@ -542,6 +598,24 @@
      "type": "note",
      "title": "Using First Nations material in your work",
      "text": "If you want to build on Aboriginal or Torres Strait Islander musical material in a sketch, talk to your teacher before you start. Some material is sacred or restricted and is not yours to sample, imitate or rework."
+    }
+   ],
+   "wall": [
+    {
+     "item": "Riff",
+     "to": "met_it"
+    },
+    {
+     "item": "Sequence",
+     "to": "met_it"
+    },
+    {
+     "item": "develop-a-motif",
+     "to": "met_it"
+    },
+    {
+     "item": "Compositional devices",
+     "to": "explain_it"
     }
    ]
   },
@@ -622,6 +696,20 @@
      "title": "Adjustment",
      "text": "There's a paragraph scaffold and a reduced-language-load version if you need them."
     }
+   ],
+   "wall": [
+    {
+     "item": "Music context",
+     "to": "met_it"
+    },
+    {
+     "item": "Musical conventions",
+     "to": "explain_it"
+    },
+    {
+     "item": "style-and-conventions",
+     "to": "hear_it"
+    }
    ]
   },
   {
@@ -680,6 +768,16 @@
        "Add a little vibrato on long notes where the style allows."
       ]
      ]
+    }
+   ],
+   "wall": [
+    {
+     "item": "Expressive devices",
+     "to": "met_it"
+    },
+    {
+     "item": "perform-in-style",
+     "to": "met_it"
     }
    ]
   },
@@ -748,6 +846,16 @@
      "type": "prose",
      "title": "Production terms to use",
      "text": "Looping, sampling, delay, echo, pitch shifting, digital reverb, electroacoustic, waveform, piano roll, beat grid."
+    }
+   ],
+   "wall": [
+    {
+     "item": "Music context",
+     "to": "explain_it"
+    },
+    {
+     "item": "Style",
+     "to": "explain_it"
     }
    ]
   },
@@ -820,6 +928,16 @@
    ],
    "posters": [
     "context"
+   ],
+   "wall": [
+    {
+     "item": "Lead sheet",
+     "to": "met_it"
+    },
+    {
+     "item": "Guitar tablature",
+     "to": "met_it"
+    }
    ]
   },
   {
@@ -907,6 +1025,16 @@
      "type": "note",
      "title": "Where this fits",
      "text": "Use this page across Weeks 1, 6 and 10. The Week 10 consolidation drill mixes all of the above."
+    }
+   ],
+   "wall": [
+    {
+     "item": "Metre",
+     "to": "met_it"
+    },
+    {
+     "item": "metre-and-rhythm",
+     "to": "met_it"
     }
    ]
   },
@@ -1007,6 +1135,24 @@
    "posters": [
     "context",
     "compositional"
+   ],
+   "wall": [
+    {
+     "item": "Style",
+     "to": "own_it"
+    },
+    {
+     "item": "Musical conventions",
+     "to": "own_it"
+    },
+    {
+     "item": "style-and-conventions",
+     "to": "explain_it"
+    },
+    {
+     "item": "device-by-ear",
+     "to": "explain_it"
+    }
    ]
   }
  ]
