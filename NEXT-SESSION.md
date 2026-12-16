@@ -10,7 +10,7 @@
 
 ## Update, 16 December 2026
 
-Lessons 15 and 29, and 22 and 26, swapped places to match the Term 2 program (moved there on 29 October so AT2's content is taught before Week 7). Lesson 23 is now "Composing lesson 4: developing the draft". *Electric Counterpoint* moved to Week 5 with its lesson, so the works are renumbered: M10 Electric Counterpoint, M11 Young Person's Guide, M12 Watermelon Man. Committed, not pushed until Matthew says so. The Canvas lessons package was rebuilt and needs importing again after the push.
+Lessons 15 and 29, and 22 and 26, swapped places to match the Term 2 program (moved there on 29 October so AT2's content is taught before Week 7). Lesson 23 is now "Composing lesson 4: developing the draft". *Electric Counterpoint* moved to Week 5 with its lesson, so the works are renumbered: M10 Electric Counterpoint, M11 Young Person's Guide, M12 Watermelon Man. Pushed and checked live the same day. The Canvas lessons package was rebuilt and needs importing again.
 
 ## Next task
 
