@@ -8,6 +8,10 @@
 - `DESIGN.md` says how the data reaches the shell and what is still this site's own (the works archive, twenty works, the assessment row in its real week). The look itself is documented in `../music-shell/README.md` and `../.serve/proto/redesign/SHELL-PLAN.md`.
 - 19 of 20 works have verified YouTube ids. M16 ("In Motion", Reznor and Ross) is closed as unsourceable, not deferred: no official upload exists on the artists' channels, a Topic channel or the label's. **Do not reopen it without new information**, for example the album appearing on a Topic channel.
 
+## Update, 16 December 2026
+
+Lessons 15 and 29, and 22 and 26, swapped places to match the Term 2 program (moved there on 29 October so AT2's content is taught before Week 7). Lesson 23 is now "Composing lesson 4: developing the draft". *Electric Counterpoint* moved to Week 5 with its lesson, so the works are renumbered: M10 Electric Counterpoint, M11 Young Person's Guide, M12 Watermelon Man. Committed, not pushed until Matthew says so. The Canvas lessons package was rebuilt and needs importing again after the push.
+
 ## Next task
 
 Nothing is owed on the build. The next real work is 2027 teaching:
