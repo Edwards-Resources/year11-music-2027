@@ -170,38 +170,33 @@
     },
     {
       "number": 15,
-      "slug": "performance-workshop-style-genre-convention",
-      "title": "Performance workshop: style, genre and convention",
+      "slug": "creating-ideas-that-reflect-a-style",
+      "title": "Creating ideas that reflect a style",
       "week": "Week 2",
-      "contentGroup": "Performing",
+      "contentGroup": "Creating and composing",
       "outcomes": [
-        "MU1-11P-01",
-        "MU1-11P-02"
+        "MU1-11C-01",
+        "MU1-11C-02"
       ],
-      "intention": "Perform repertoire in a chosen style, applying that style's conventions, and tell apart a stylistic choice, required by the style, from a personal choice, the performer's own preference.",
-      "whatYouWillDo": "Perform a passage applying a named style's conventions, and separate those conventions from your own personal performance choices in the logbook.",
+      "intention": "Write a short idea to the conventions of a nominated style, rewrite it to the conventions of a contrasting style, and log what had to change and why.",
+      "whatYouWillDo": "Write the same idea in two contrasting styles, and explain in the log what had to change between them.",
       "listening": null,
       "listeningNote": null,
       "steps": [
-        "Choose repertoire in a nominated style from your own performance program.",
-        "Before you play, list two or three conventions of that style. These are the things that have to be there for it to sound like the style, whatever you'd personally prefer.",
-        "Perform it and apply those conventions on purpose.",
-        "In your logbook, write which choices were stylistic, which were personal, and how you know the difference."
+        "Write a short version of your AT2 idea (four to eight bars) to the conventions of a nominated style.",
+        "Rewrite the same idea to the conventions of a contrasting style. Only change what the new style requires.",
+        "Log the pair together. Add a note on what had to change and why, and what stayed the same.",
+        "Bring the pair to your checkpoint 1 conference this week. It goes in your log as research and experimentation."
       ],
       "criteria": [
-        "Perform a passage applying a named style's conventions.",
-        "Separate those conventions from your own personal performance choices, in the logbook."
+        "Write the same idea in two contrasting styles.",
+        "Explain, in the log, what had to change between them."
       ],
       "blocks": [
         {
           "type": "prose",
           "title": "Why this matters",
-          "text": "Two performers can play the same notes and sound like they're in different styles. That's because style lives in the choices the notation doesn't fix, like swing feel, articulation weight, ornamentation and where you sit on the beat. MU1-11P-02 asks you to play inside a style's conventions on purpose."
-        },
-        {
-          "type": "prose",
-          "title": "Worked example",
-          "text": "A student playing a blues shuffle bends the third and seventh, plays slightly behind the beat, and keeps the dynamics fairly even. Play the same melody straight and on the beat without the bends, and it stops sounding like blues, even though the pitches haven't changed. The bend and the delay are stylistic. How hard the student likes to hit a note is a personal choice."
+          "text": "Stylistic writing is a set of decisions you can learn. You don't need to be born with a talent for it. Rewriting the same idea in a contrasting style makes those decisions visible. Whatever stays the same shows you what was arbitrary. Whatever has to change shows you what the style requires."
         }
       ]
     },
@@ -499,55 +494,63 @@
     },
     {
       "number": 22,
-      "slug": "aural-drill-ii-v7-progressions-cadences",
-      "title": "Aural drill: ii and V7 in progressions and cadences",
+      "slug": "harmonic-textural-devices-expressive-depth",
+      "title": "Harmonic and textural devices, and expressive depth",
       "week": "Week 5",
       "contentGroup": "Listening, analysing and responding",
       "outcomes": [
+        "MU1-11L-01",
         "MU1-11L-02"
       ],
-      "intention": "Add the supertonic, ii and ii diminished, and the dominant seventh to the Term 1 chord vocabulary. Hear the pull of V7 resolving to I before naming it, then take short dictation of a four-chord progression.",
-      "whatYouWillDo": "Hear and play a ii-V-I progression, and correctly identify a short dictated four-chord progression using the chord vocabulary taught so far.",
-      "listening": null,
-      "listeningNote": null,
+      "intention": "Analyse how harmonic and textural devices create expressive depth, and compare the same devices heard in an acoustic and an electronic work.",
+      "whatYouWillDo": "Name a harmonic and a textural device in a work, and explain the expressive effect each creates.",
+      "listening": 10,
+      "listeningNote": "This is the electronic work in this fortnight's acoustic/electronic comparison. Its layered guitar canon carries a harmonic and a textural device at the same time.",
       "steps": [
-        "Play I, IV and V (Term 1 vocabulary) as a refresher. Then we add ii and V7 in the same key.",
-        "Play ii-V-I on keyboards and guitars. Listen for the pull of V7 resolving to I.",
-        "Short dictation. Identify by ear a four-chord progression that uses this term's and last term's vocabulary.",
-        "We check the answers together and replay any progression the class missed."
+        "Listen to two works, one acoustic and one electronic. They're chosen so you can hear the same devices in both.",
+        "Identify harmonic devices in each (modulation, dissonance, resolution, drone, pedal point) and describe the expressive effect each produces.",
+        "Identify textural devices in each (canon, doubling, layering, countermelody, looping) and describe their expressive effect.",
+        "Compare the two works. Does the same device create a similar or a different expressive effect in each?",
+        "Mark one place in your own AT2 draft where one of these devices could add depth. You'll use it in this week's composing lesson."
       ],
       "criteria": [
-        "Hear and play a ii-V-I progression.",
-        "Correctly identify a short dictated four-chord progression using the chord vocabulary taught so far."
+        "Name a harmonic and a textural device in a work.",
+        "Explain the expressive effect each creates."
       ],
       "blocks": [
         {
+          "type": "media",
+          "embed": "N2s410ZANPY",
+          "brief": "Steve Reich's Electric Counterpoint, third movement: this is the electronic work in this fortnight's acoustic/electronic comparison."
+        },
+        {
           "type": "table",
-          "title": "This week's additions to the chord vocabulary",
+          "title": "Harmonic and textural devices",
           "columns": [
-            "Chord",
-            "Function",
-            "What to listen for"
+            "Harmonic devices",
+            "Textural devices"
           ],
           "rows": [
             [
-              "ii / ii°",
-              "Supertonic, sets up the dominant",
-              "A step of tension before the pull toward V"
-            ],
-            [
-              "V7",
-              "Dominant seventh",
-              "A stronger pull to I than plain V, from the added dissonant 7th"
+              "Modulation, dissonance, resolution, drone, pedal point",
+              "Canon, doubling, layering, countermelody, looping"
             ]
           ]
+        },
+        {
+          "type": "prose",
+          "title": "Why this matters",
+          "text": "Depth comes from how the layers and harmony interact. A dense, loud texture can feel shallow if every layer moves together. A quiet passage with a drone under a slowly shifting melody can feel deep because of the tension between what stays still and what moves."
         }
+      ],
+      "posters": [
+        "compositional"
       ]
     },
     {
       "number": 23,
-      "slug": "composition-workshop-developing-the-draft",
-      "title": "Composition workshop: developing the draft",
+      "slug": "composing-lesson-4-developing-the-draft",
+      "title": "Composing lesson 4: developing the draft",
       "week": "Week 5",
       "contentGroup": "Creating and composing",
       "outcomes": [
@@ -559,7 +562,7 @@
       "listening": null,
       "listeningNote": null,
       "steps": [
-        "This is a working session on your AT2 composition draft. Start by reviewing the three development techniques in the concept table.",
+        "This is a full lesson on your AT2 draft. Start with the place you marked last lesson, then review the three development techniques in the table.",
         "Apply at least two of the three techniques to your own draft material.",
         "Compare the developed material with the original. Can you still hear the connection to the source idea?",
         "In your log, write which technique or techniques you applied and which one you kept in the final draft."
@@ -608,7 +611,7 @@
       ],
       "intention": "Explain how the conventions of a style govern how an idea is presented, developed and varied, and compare the same kind of variation across two different styles.",
       "whatYouWillDo": "Explain, for two contrasting styles, what their conventions allow to change under variation and what they keep fixed.",
-      "listening": 11,
+      "listening": 12,
       "listeningNote": "This is the set jazz example for this fortnight's style comparison. We pair it with a pop verse-and-chorus work the class chooses.",
       "steps": [
         "Compare two contrasting styles that both use a form of variation (for example a jazz head and solo against a pop verse and chorus).",
@@ -650,7 +653,7 @@
       ],
       "intention": "Study one theme and variations for variation, extension and transformation. Track a single element through each variation, and describe what was changed and what was held constant.",
       "whatYouWillDo": "Track one element of a theme through its variations, and describe for at least two variations what changed and what stayed constant.",
-      "listening": 10,
+      "listening": 11,
       "listeningNote": "Britten borrowed the theme from Purcell. Each variation gives it to a different instrument family, so it's the clearest example we have of following one element as it changes.",
       "steps": [
         "Listen to the theme on its own first and note its key features (melody, harmony, rhythm, texture).",
@@ -677,56 +680,49 @@
     },
     {
       "number": 26,
-      "slug": "harmonic-textural-devices-expressive-depth",
-      "title": "Harmonic and textural devices, and expressive depth",
+      "slug": "aural-drill-ii-v7-progressions-cadences",
+      "title": "Aural drill: ii and V7 in progressions and cadences",
       "week": "Week 7",
       "contentGroup": "Listening, analysing and responding",
       "outcomes": [
-        "MU1-11L-01",
         "MU1-11L-02"
       ],
-      "intention": "Analyse how harmonic and textural devices create expressive depth, and compare the same devices heard in an acoustic and an electronic work.",
-      "whatYouWillDo": "Name a harmonic and a textural device in a work, and explain the expressive effect each creates.",
-      "listening": 12,
-      "listeningNote": "This is the electronic work in this fortnight's acoustic/electronic comparison. Its layered guitar canon carries a harmonic and a textural device at the same time.",
+      "intention": "Add the supertonic, ii and ii diminished, and the dominant seventh to the Term 1 chord vocabulary. Hear the pull of V7 resolving to I before naming it, then take short dictation of a four-chord progression.",
+      "whatYouWillDo": "Hear and play a ii-V-I progression, and correctly identify a short dictated four-chord progression using the chord vocabulary taught so far.",
+      "listening": null,
+      "listeningNote": null,
       "steps": [
-        "Listen to two works, one acoustic and one electronic. They're chosen so you can hear the same devices in both.",
-        "Identify harmonic devices in each (modulation, dissonance, resolution, drone, pedal point) and describe the expressive effect each produces.",
-        "Identify textural devices in each (canon, doubling, layering, countermelody, looping) and describe their expressive effect.",
-        "Compare the two works. Does the same device create a similar or a different expressive effect in each?"
+        "Play I, IV and V (Term 1 vocabulary) as a refresher. Then we add ii and V7 in the same key.",
+        "Play ii-V-I on keyboards and guitars. Listen for the pull of V7 resolving to I.",
+        "Short dictation. Identify by ear a four-chord progression that uses this term's and last term's vocabulary.",
+        "We check the answers together and replay any progression the class missed."
       ],
       "criteria": [
-        "Name a harmonic and a textural device in a work.",
-        "Explain the expressive effect each creates."
+        "Hear and play a ii-V-I progression.",
+        "Correctly identify a short dictated four-chord progression using the chord vocabulary taught so far."
       ],
       "blocks": [
         {
-          "type": "media",
-          "embed": "N2s410ZANPY",
-          "brief": "Steve Reich's Electric Counterpoint, third movement: this is the electronic work in this fortnight's acoustic/electronic comparison."
-        },
-        {
           "type": "table",
-          "title": "Harmonic and textural devices",
+          "title": "This week's additions to the chord vocabulary",
           "columns": [
-            "Harmonic devices",
-            "Textural devices"
+            "Chord",
+            "Function",
+            "What to listen for"
           ],
           "rows": [
             [
-              "Modulation, dissonance, resolution, drone, pedal point",
-              "Canon, doubling, layering, countermelody, looping"
+              "ii / ii°",
+              "Supertonic, sets up the dominant",
+              "A step of tension before the pull toward V"
+            ],
+            [
+              "V7",
+              "Dominant seventh",
+              "A stronger pull to I than plain V, from the added dissonant 7th"
             ]
           ]
-        },
-        {
-          "type": "prose",
-          "title": "Why this matters",
-          "text": "Depth comes from how the layers and harmony interact. A dense, loud texture can feel shallow if every layer moves together. A quiet passage with a drone under a slowly shifting melody can feel deep because of the tension between what stays still and what moves."
         }
-      ],
-      "posters": [
-        "compositional"
       ]
     },
     {
@@ -821,32 +817,38 @@
     },
     {
       "number": 29,
-      "slug": "creating-ideas-that-reflect-a-style",
-      "title": "Creating ideas that reflect a style",
+      "slug": "performance-workshop-style-genre-convention",
+      "title": "Performance workshop: style, genre and convention",
       "week": "Week 8",
-      "contentGroup": "Creating and composing",
+      "contentGroup": "Performing",
       "outcomes": [
-        "MU1-11C-01",
-        "MU1-11C-02"
+        "MU1-11P-01",
+        "MU1-11P-02"
       ],
-      "intention": "Write a short idea to the conventions of a nominated style, rewrite it to the conventions of a contrasting style, and log what had to change and why.",
-      "whatYouWillDo": "Write the same idea in two contrasting styles, and explain in the log what had to change between them.",
+      "intention": "Perform repertoire in a chosen style, applying that style's conventions, and tell apart a stylistic choice, required by the style, from a personal choice, the performer's own preference.",
+      "whatYouWillDo": "Perform a passage applying a named style's conventions, and separate those conventions from your own personal performance choices in the logbook.",
       "listening": null,
       "listeningNote": null,
       "steps": [
-        "Write a short idea (four to eight bars) to the conventions of a nominated style, using vocabulary and techniques studied this term.",
-        "Rewrite the same idea to the conventions of a contrasting style. Only change what the new style requires.",
-        "Log the pair together. Add a note on what had to change and why, and what stayed the same."
+        "Choose repertoire in a nominated style from your own performance program.",
+        "Before you play, list two or three conventions of that style. These are the things that have to be there for it to sound like the style, whatever you'd personally prefer.",
+        "Perform it and apply those conventions on purpose.",
+        "In your logbook, write which choices were stylistic, which were personal, and how you know the difference."
       ],
       "criteria": [
-        "Write the same idea in two contrasting styles.",
-        "Explain, in the log, what had to change between them."
+        "Perform a passage applying a named style's conventions.",
+        "Separate those conventions from your own personal performance choices, in the logbook."
       ],
       "blocks": [
         {
           "type": "prose",
           "title": "Why this matters",
-          "text": "Stylistic writing is a set of decisions you can learn. You don't need to be born with a talent for it. Rewriting the same idea in a contrasting style makes those decisions visible. Whatever stays the same shows you what was arbitrary. Whatever has to change shows you what the style requires."
+          "text": "Two performers can play the same notes and sound like they're in different styles. That's because style lives in the choices the notation doesn't fix, like swing feel, articulation weight, ornamentation and where you sit on the beat. MU1-11P-02 asks you to play inside a style's conventions on purpose."
+        },
+        {
+          "type": "prose",
+          "title": "Worked example",
+          "text": "A student playing a blues shuffle bends the third and seventh, plays slightly behind the beat, and keeps the dynamics fairly even. Play the same melody straight and on the beat without the bends, and it stops sounding like blues, even though the pitches haven't changed. The bend and the delay are stylistic. How hard the student likes to hit a note is a personal choice."
         }
       ]
     },

@@ -100,6 +100,17 @@
   },
   {
     "no": 10,
+    "title": "Electric Counterpoint, third movement",
+    "short": "Electric Counterpoint",
+    "composer": "Reich",
+    "full": "Steve Reich, \"Electric Counterpoint, third movement (Fast)\" (1987)",
+    "category": "Western art music",
+    "term": 2,
+    "week": 5,
+    "lesson": 22
+  },
+  {
+    "no": 11,
     "title": "Young Person's Guide to the Orchestra",
     "short": "Young Person's Guide to the Orchestra",
     "composer": "Britten",
@@ -110,7 +121,7 @@
     "lesson": 25
   },
   {
-    "no": 11,
+    "no": 12,
     "title": "Watermelon Man",
     "short": "Watermelon Man",
     "composer": "Hancock",
@@ -119,17 +130,6 @@
     "term": 2,
     "week": 6,
     "lesson": 24
-  },
-  {
-    "no": 12,
-    "title": "Electric Counterpoint, third movement",
-    "short": "Electric Counterpoint",
-    "composer": "Reich",
-    "full": "Steve Reich, \"Electric Counterpoint, third movement (Fast)\" (1987)",
-    "category": "Western art music",
-    "term": 2,
-    "week": 7,
-    "lesson": 26
   },
   {
     "no": 13,
