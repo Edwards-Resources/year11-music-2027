@@ -155,7 +155,7 @@
    "number": 1,
    "slug": "style-genre-conventions",
    "title": "Style, genre and conventions",
-   "week": "Weeks 1–2",
+   "week": "Week 2",
    "contentGroup": "Listening, analysing and responding",
    "outcomes": [
     "MU1-11L-01"
@@ -383,7 +383,7 @@
    "intention": "Recognise pentatonic, major, minor and Aeolian tonality by ear, sing and play these scales on a keyboard, and describe what you hear that tells you the tonality.",
    "whatYouWillDo": "Hear major versus minor reliably, identify pentatonic and Aeolian, and say what you heard that told you.",
    "listening": 6,
-   "listeningNote": "I chose this one because its verse and chorus sit in different tonalities. It's good ear-training for telling major from minor inside one song.",
+   "listeningNote": "I chose this one because the same two chords loop for nearly the whole song. Listen for whether the tonality changes in the chorus, or whether something else does.",
    "steps": [
     "Play C major, then C minor on keyboard. Name the note that changed (the third).",
     "Play the black keys only to hear a pentatonic scale.",
@@ -399,7 +399,7 @@
     {
      "type": "media",
      "embed": "Y3ywicffOj4",
-     "brief": "Fleetwood Mac's Dreams: the verse and chorus sit in different tonalities. Listen for the shift by ear before you name it."
+     "brief": "Fleetwood Mac's Dreams. Decide whether the verse sounds bright or dark, then do the same for the chorus. Say what you heard that told you."
     },
     {
      "type": "table",
@@ -541,7 +541,7 @@
    "number": 5,
    "slug": "motifs-and-development-in-the-daw",
    "title": "Motifs and development in the DAW",
-   "week": "Weeks 2, 4, 8 & 10",
+   "week": "Weeks 3, 4, 8 & 10",
    "contentGroup": "Creating and composing",
    "outcomes": [
     "MU1-11C-01",
@@ -552,7 +552,7 @@
    "listening": null,
    "listeningNote": "This is a creating lesson, so there's no listening example. Use GarageBand on the iPads, or Flat.io for notation.",
    "steps": [
-    "Week 2: improvise and capture a short motif that reflects a chosen tradition.",
+    "Week 3: improvise and capture a short motif that reflects a chosen tradition.",
     "Week 4: extend the motif using rhythmic and melodic devices.",
     "Week 8: add a simple I, IV, V, vi progression under the motif.",
     "Week 10: get feedback, refine, and export an audio file."
@@ -716,7 +716,7 @@
    "number": 7,
    "slug": "performance-technique-and-expression",
    "title": "Performance: technique and expression for style",
-   "week": "Weeks 2, 4, 6 & 10",
+   "week": "Weeks 3, 4, 6 & 10",
    "contentGroup": "Performing",
    "outcomes": [
     "MU1-11P-01",
@@ -727,7 +727,7 @@
    "listening": null,
    "listeningNote": "This is a performing lesson, so you're the listening example. These workshops are also rehearsal for your AT1 performance.",
    "steps": [
-    "Week 2: work on technique for the style. Aim for clean, controlled playing that fits the idiom.",
+    "Week 3: work on technique for the style. Aim for clean, controlled playing that fits the idiom.",
     "Week 4: work on expression through dynamics, articulation and phrasing.",
     "Write a logbook entry each workshop. Note what you performed, one technique or expressive choice you worked on, the feedback you got and one goal for next time.",
     "Keep your logbook up to date. It's your evidence of progress toward AT1."
@@ -944,7 +944,7 @@
    "number": 10,
    "slug": "aural-and-theory-drills",
    "title": "Aural and theory drills: metre, tempo and rhythm",
-   "week": "Weeks 1, 6 & 10",
+   "week": "Weeks 2, 6 & 10",
    "contentGroup": "Theoretical language",
    "outcomes": [
     "MU1-11L-02"
@@ -1024,7 +1024,7 @@
     {
      "type": "note",
      "title": "Where this fits",
-     "text": "Use this page across Weeks 1, 6 and 10. The Week 10 consolidation drill mixes all of the above."
+     "text": "Use this page across Weeks 2, 6 and 10. The Week 10 consolidation drill mixes all of the above."
     }
    ],
    "wall": [
@@ -1042,7 +1042,7 @@
    "number": 11,
    "slug": "unit-review-and-vocabulary",
    "title": "Unit review and vocabulary check",
-   "week": "Weeks 9–10",
+   "week": "Week 11",
    "contentGroup": "Listening, analysing and responding",
    "outcomes": [
     "MU1-11L-01",
@@ -1054,7 +1054,7 @@
    "listeningNote": "I'll choose excerpts on the day from works we've already studied this term. There's nothing new in a review lesson.",
    "steps": [
     "Do the cumulative review quiz. It has twelve questions across the whole term, covering Music context and Music language, rhythmic and melodic devices, tonality and harmony by ear, metre, notation types and production techniques.",
-    "Check your glossary. Work back through the unit glossary you've been building since Week 1. If you can't define a term in your own words, rewrite it in your own words before Term 2.",
+    "Check your glossary. Work back through the unit glossary you've been building since Week 2. If you can't define a term in your own words, rewrite it in your own words before Term 2.",
     "Listen to short excerpts from works we've already studied and name them cold. For each one, give the style, one convention you can hear and one Music language feature.",
     "Write one well-formed dot point on a work from this term. Then swap with a partner and check theirs against the same three parts.",
     "Name one thing from Contexts of music you expect to carry into Creative practice next term."
