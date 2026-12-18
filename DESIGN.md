@@ -63,7 +63,7 @@ One vocabulary across the music sites, plain words over the old metaphors (decis
 ## Content decisions that outlived the old look
 
 - **One ICIP note, on Lesson 5 only**, in student voice and titled "Using First Nations material in your work", because that is the composing lesson and it is a real constraint on what a student may make. The three generic teacher-facing notes were removed on 16 August 2026. ICIP is not assessed content in Music 1; do not put it back on other pages without revisiting that.
-- **M16 ("In Motion") stays "Not sourced yet"** on Lesson 37. No official upload exists; see `NEXT-SESSION.md`.
+- **M16 ("In Motion") stays "Not sourced yet"** on Lesson 41. No official upload exists; see `NEXT-SESSION.md`.
 
 ## The look this replaced
 

@@ -202,6 +202,61 @@
     },
     {
       "number": 16,
+      "slug": "composing-lesson-1-the-plan-and-the-model-works",
+      "title": "Composing lesson 1: the plan and the model works",
+      "week": "Week 2",
+      "contentGroup": "Creating and composing",
+      "outcomes": [
+        "MU1-11L-01",
+        "MU1-11C-01",
+        "MU1-11C-02"
+      ],
+      "intention": "Turn your model works into a plan for your AT2 piece, and talk it through with your teacher at checkpoint 1.",
+      "whatYouWillDo": "Finish the plan in your log, bring it to a short conference, and log what came out of it.",
+      "listening": null,
+      "listeningNote": null,
+      "steps": [
+        "This is a full lesson on your AT2 piece. Save a dated copy of your project or flat.io link before you start.",
+        "Finish the \"From listening to plan\" table in your log, naming the model work behind each decision. Bring the pair of style versions you wrote last lesson.",
+        "Your teacher calls you up for a short conference. Have the three things in the table ready.",
+        "Fill in row 1 of the checkpoint record the same lesson: the feedback, and what you'll change. Then keep working on your opening."
+      ],
+      "criteria": [
+        "My plan names the model work behind each decision.",
+        "Checkpoint 1 is in my log, with a dated copy saved."
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Conference prompts",
+          "columns": [
+            "Prompt",
+            "Have ready"
+          ],
+          "rows": [
+            [
+              "What is your piece trying to do?",
+              "Your intent in one sentence"
+            ],
+            [
+              "Which model works is it built on, and what did you take from each?",
+              "Your model works listening page"
+            ],
+            [
+              "What shape will it have?",
+              "Each section, with its length"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Voice notes",
+          "text": "You can record a voice note instead of writing a log entry. Say the date at the start."
+        }
+      ]
+    },
+    {
+      "number": 17,
       "slug": "electronic-music-repertoire-digital-processes",
       "title": "Electronic music as repertoire, and digital processes on timbre",
       "week": "Week 3",
@@ -284,7 +339,7 @@
       ]
     },
     {
-      "number": 17,
+      "number": 18,
       "slug": "daws-virtual-instruments-effects-as-sound-sources",
       "title": "DAWs, virtual instruments and effects as sound sources",
       "week": "Week 3",
@@ -316,7 +371,69 @@
       ]
     },
     {
-      "number": 18,
+      "number": 19,
+      "slug": "composing-lesson-2-a-rough-version-of-the-whole-piece",
+      "title": "Composing lesson 2: a rough version of the whole piece",
+      "week": "Week 3",
+      "contentGroup": "Creating and composing",
+      "outcomes": [
+        "MU1-11C-01",
+        "MU1-11C-02"
+      ],
+      "intention": "Get every section of your piece down in rough before you polish any of it.",
+      "whatYouWillDo": "Record a rough take of every section in order, so the whole piece exists from start to finish.",
+      "listening": null,
+      "listeningNote": null,
+      "steps": [
+        "This is a full lesson on your AT2 piece. Save a dated copy before you start.",
+        "Use the structure from your plan. Copy the template below into your log, one row for each section.",
+        "Record a rough take of every section in order. Wrong notes are fine. Move on once a section has its idea, its length and its instruments.",
+        "Log entry at the end: what exists now, and which section is weakest. If you haven't had your checkpoint 1 conference yet, your teacher will call you up."
+      ],
+      "criteria": [
+        "Every section of my piece exists in rough, in order.",
+        "My log says which section is weakest."
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Structure template",
+          "columns": [
+            "Section",
+            "Length",
+            "What happens",
+            "Rough take"
+          ],
+          "rows": [
+            [
+              "Intro",
+              "0:00 to 0:15",
+              "Riff on synth bass, alone",
+              "Done"
+            ],
+            [
+              "A",
+              "0:15 to 0:45",
+              "The hook enters over the riff",
+              "Done"
+            ],
+            [
+              "B",
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Your choice",
+          "text": "Work on an instrument, with your voice, in a DAW or in flat.io."
+        }
+      ]
+    },
+    {
+      "number": 20,
       "slug": "aural-drill-dorian-lydian-mixolydian",
       "title": "Aural drill: Dorian, Lydian and Mixolydian",
       "week": "Week 3",
@@ -373,7 +490,7 @@
       ]
     },
     {
-      "number": 19,
+      "number": 21,
       "slug": "songwriting-building-from-a-hook",
       "title": "Songwriting: building a work from a hook",
       "week": "Week 4",
@@ -426,7 +543,7 @@
       ]
     },
     {
-      "number": 20,
+      "number": 22,
       "slug": "performance-workshop-articulation-dynamics-phrasing",
       "title": "Performance workshop: expression through articulation, dynamics and phrasing",
       "week": "Week 4",
@@ -457,7 +574,61 @@
       ]
     },
     {
-      "number": 21,
+      "number": 23,
+      "slug": "composing-lesson-3-first-draft-audio-and-feedback",
+      "title": "Composing lesson 3: first draft audio and feedback",
+      "week": "Week 4",
+      "contentGroup": "Creating and composing",
+      "outcomes": [
+        "MU1-11C-01",
+        "MU1-11C-02"
+      ],
+      "intention": "Get feedback on your first draft against the AT2 marking guidelines, and change something because of it.",
+      "whatYouWillDo": "Play your draft to a partner, give and get feedback with the stems below, then act on it.",
+      "listening": null,
+      "listeningNote": null,
+      "steps": [
+        "This is a full lesson on your AT2 piece. Save a dated copy and export your draft audio, including the parts that aren't working.",
+        "In pairs, listen to each other's draft twice. Give feedback with the stems below, one for each criterion.",
+        "Spend the rest of the lesson acting on one piece of feedback.",
+        "Fill in row 2 of the checkpoint record: the feedback, who gave it, and what it changed."
+      ],
+      "criteria": [
+        "I changed something in my piece because of feedback.",
+        "Checkpoint 2 is in my log, with a dated copy saved."
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Feedback stems",
+          "columns": [
+            "Part B criterion",
+            "Stem"
+          ],
+          "rows": [
+            [
+              "Use of Compositional language to create and develop musical ideas",
+              "Your idea at ___ is developed by ___. It could go further if ___."
+            ],
+            [
+              "Structure, and control of Music language across the whole piece",
+              "The piece moves from ___ to ___. The section that feels unfinished is ___ because ___."
+            ],
+            [
+              "Realisation of musical intent",
+              "You said you wanted ___. I can hear it at ___. I can't hear it yet at ___."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Note",
+          "text": "Your teacher may hold a conference with you instead of pairing you with a partner."
+        }
+      ]
+    },
+    {
+      "number": 24,
       "slug": "timbre-study-one-idea-across-contrasting-media",
       "title": "Timbre study: one idea across contrasting media",
       "week": "Week 5",
@@ -493,7 +664,7 @@
       ]
     },
     {
-      "number": 22,
+      "number": 25,
       "slug": "harmonic-textural-devices-expressive-depth",
       "title": "Harmonic and textural devices, and expressive depth",
       "week": "Week 5",
@@ -548,7 +719,7 @@
       ]
     },
     {
-      "number": 23,
+      "number": 26,
       "slug": "composing-lesson-4-developing-the-draft",
       "title": "Composing lesson 4: developing the draft",
       "week": "Week 5",
@@ -601,7 +772,7 @@
       ]
     },
     {
-      "number": 24,
+      "number": 27,
       "slug": "conventions-and-variation",
       "title": "Conventions and variation",
       "week": "Week 6",
@@ -642,7 +813,7 @@
       ]
     },
     {
-      "number": 25,
+      "number": 28,
       "slug": "theme-and-variations-western-art-music",
       "title": "Theme and variations: a worked case in Western art music",
       "week": "Week 6",
@@ -679,7 +850,65 @@
       ]
     },
     {
-      "number": 26,
+      "number": 29,
+      "slug": "composing-lesson-5-structure-and-refinement",
+      "title": "Composing lesson 5: structure and refinement",
+      "week": "Week 6",
+      "contentGroup": "Creating and composing",
+      "outcomes": [
+        "MU1-11C-01",
+        "MU1-11C-02"
+      ],
+      "intention": "Judge your piece against what you set out to do, and decide what to finish before it's due.",
+      "whatYouWillDo": "Evaluate your piece against your intent and the marking guidelines, name one structural weakness, and plan the fix.",
+      "listening": null,
+      "listeningNote": null,
+      "steps": [
+        "This is the last composing lesson before AT2 is due. Save a dated copy before you start.",
+        "Listen to your whole piece once without stopping. Then answer the self-evaluation questions below in your log.",
+        "Your teacher calls you up for a conference to confirm what is left to finish before Week 7.",
+        "Fill in row 3 of the checkpoint record, then start the fix."
+      ],
+      "criteria": [
+        "I named one structural weakness and how I will fix it.",
+        "I know what is left to finish before the due date."
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Self-evaluation",
+          "columns": [
+            "Question",
+            "The marking guidelines say"
+          ],
+          "rows": [
+            [
+              "Is my intent realised? Where can you hear it?",
+              "\"The stated intent is fully realised\""
+            ],
+            [
+              "Is the piece shaped from beginning to end? Which section is weakest?",
+              "\"shaped convincingly from beginning to end\""
+            ],
+            [
+              "Are my ideas developed, or only repeated?",
+              "\"inventive and genuinely developed\""
+            ],
+            [
+              "Can each decision in my log be heard in the recording?",
+              "\"traceable in the recording\""
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Due Week 7",
+          "text": "One MP3 of 90 seconds to three minutes, and your log with its dated copies."
+        }
+      ]
+    },
+    {
+      "number": 30,
       "slug": "aural-drill-ii-v7-progressions-cadences",
       "title": "Aural drill: ii and V7 in progressions and cadences",
       "week": "Week 7",
@@ -726,7 +955,7 @@
       ]
     },
     {
-      "number": 27,
+      "number": 31,
       "slug": "performance-workshop-adjusting-expression-to-context",
       "title": "Performance workshop: adjusting expression to the context",
       "week": "Week 7",
@@ -758,7 +987,7 @@
       ]
     },
     {
-      "number": 28,
+      "number": 32,
       "slug": "graphic-scores-daw-visualisations",
       "title": "Graphic scores and DAW visualisations",
       "week": "Week 8",
@@ -816,7 +1045,7 @@
       ]
     },
     {
-      "number": 29,
+      "number": 33,
       "slug": "performance-workshop-style-genre-convention",
       "title": "Performance workshop: style, genre and convention",
       "week": "Week 8",
@@ -853,7 +1082,7 @@
       ]
     },
     {
-      "number": 30,
+      "number": 34,
       "slug": "aural-consolidation-first-taste-of-exam-format",
       "title": "Aural consolidation: first taste of examination format",
       "week": "Week 8",
@@ -884,7 +1113,7 @@
       ]
     },
     {
-      "number": 31,
+      "number": 35,
       "slug": "loop-based-against-through-composed-structures",
       "title": "Loop-based against through-composed structures",
       "week": "Week 10",
@@ -932,7 +1161,7 @@
       ]
     },
     {
-      "number": 32,
+      "number": 36,
       "slug": "unit-review-and-vocabulary-check",
       "title": "Unit review and vocabulary check",
       "week": "Week 10",

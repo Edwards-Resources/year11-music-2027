@@ -12,6 +12,10 @@
 
 Lessons 15 and 29, and 22 and 26, swapped places to match the Term 2 program (moved there on 29 October so AT2's content is taught before Week 7). Lesson 23 is now "Composing lesson 4: developing the draft". *Electric Counterpoint* moved to Week 5 with its lesson, so the works are renumbered: M10 Electric Counterpoint, M11 Young Person's Guide, M12 Watermelon Man. Pushed and checked live the same day. The Canvas lessons package was rebuilt and imported again the same day.
 
+## Update, 18 December 2026
+
+Composing lessons 1, 2, 3 and 5 added to Term 2 where the program has them (lessons 16, 19, 23 and 29), so all five AT2 composing lessons are on the site. Composing lesson 4 is now 26. Term 2 runs 12 to 36, Term 3 runs 37 to 54, and the course has 54 lessons. The four new pages exist only on the site, not as .docx in the Term 2 lesson content folder. The Canvas lessons package was rebuilt the same day and needs importing again, then the old Term 3 pages at addresses 33 to 36 deleted by hand.
+
 ## Next task
 
 Nothing is owed on the build. The next real work is 2027 teaching:

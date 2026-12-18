@@ -12,10 +12,10 @@
     "weighting": "40%",
     "detail": "The task has two parts, the written aural skills paper (20%) and a performance of your individual study piece (20%). The full task and rubric are in Canvas."
   },
-  "lessonNumberStart": 33,
+  "lessonNumberStart": 37,
   "lessons": [
     {
-      "number": 33,
+      "number": 37,
       "slug": "unit-launch-how-screen-music-works",
       "title": "Unit launch: how screen music works",
       "week": "Week 1",
@@ -92,7 +92,7 @@
       ]
     },
     {
-      "number": 34,
+      "number": 38,
       "slug": "performance-choosing-from-the-screen-literature",
       "title": "Performance: starting your AT3 piece",
       "week": "Week 1",
@@ -123,7 +123,7 @@
       ]
     },
     {
-      "number": 35,
+      "number": 39,
       "slug": "leitmotif-and-thematic-transformation",
       "title": "Leitmotif and thematic transformation",
       "week": "Week 2",
@@ -165,7 +165,7 @@
       ]
     },
     {
-      "number": 36,
+      "number": 40,
       "slug": "notation-for-screen",
       "title": "Notation for screen",
       "week": "Week 2",
@@ -226,7 +226,7 @@
       ]
     },
     {
-      "number": 37,
+      "number": 41,
       "slug": "electronic-and-hybrid-screen-scoring",
       "title": "Electronic and hybrid screen scoring",
       "week": "Week 3",
@@ -291,7 +291,7 @@
       ]
     },
     {
-      "number": 38,
+      "number": 42,
       "slug": "composing-scoring-a-short-scene",
       "title": "Composing: scoring a short scene",
       "week": "Week 3",
@@ -323,7 +323,7 @@
       ]
     },
     {
-      "number": 39,
+      "number": 43,
       "slug": "screen-music-beyond-hollywood",
       "title": "Screen music beyond Hollywood",
       "week": "Week 4",
@@ -363,7 +363,7 @@
       ]
     },
     {
-      "number": 40,
+      "number": 44,
       "slug": "performance-workshop-interpretative-decisions",
       "title": "Performance workshop: interpretative decisions",
       "week": "Week 4",
@@ -393,7 +393,7 @@
       ]
     },
     {
-      "number": 41,
+      "number": 45,
       "slug": "improvising-and-experimenting-on-a-cue",
       "title": "Improvising and experimenting on a cue",
       "week": "Week 4",
@@ -424,7 +424,7 @@
       ]
     },
     {
-      "number": 42,
+      "number": 46,
       "slug": "same-scene-scored-two-ways-and-an-australian-work",
       "title": "The same scene scored two ways, and an Australian work",
       "week": "Week 5",
@@ -466,7 +466,7 @@
       ]
     },
     {
-      "number": 43,
+      "number": 47,
       "slug": "performance-workshop-refining-from-recordings",
       "title": "Performance workshop: refining from recordings",
       "week": "Week 5",
@@ -498,7 +498,7 @@
       ]
     },
     {
-      "number": 44,
+      "number": 48,
       "slug": "individual-study-research-and-analysis",
       "title": "Individual study: research and analysis",
       "week": "Week 6",
@@ -530,7 +530,7 @@
       ]
     },
     {
-      "number": 45,
+      "number": 49,
       "slug": "documenting-the-individual-study",
       "title": "Documenting the individual study",
       "week": "Week 6",
@@ -562,7 +562,7 @@
       ]
     },
     {
-      "number": 46,
+      "number": 50,
       "slug": "individual-study-share-back",
       "title": "Individual study share-back",
       "week": "Week 7",
@@ -592,7 +592,7 @@
       ]
     },
     {
-      "number": 47,
+      "number": 51,
       "slug": "examination-feedback-and-error-analysis",
       "title": "Examination feedback and error analysis",
       "week": "Week 8",
@@ -622,7 +622,7 @@
       ]
     },
     {
-      "number": 48,
+      "number": 52,
       "slug": "terms-creative-product-a-short-screen-cue",
       "title": "The term's creative product: a short screen cue",
       "week": "Week 8",
@@ -653,7 +653,7 @@
       ]
     },
     {
-      "number": 49,
+      "number": 53,
       "slug": "introducing-the-year-12-course",
       "title": "Introducing the Year 12 course",
       "week": "Week 9",
@@ -715,7 +715,7 @@
       ]
     },
     {
-      "number": 50,
+      "number": 54,
       "slug": "unit-review-vocabulary-check-and-a-first-year-12-listen",
       "title": "Unit review, vocabulary check, and a first Year 12 listen",
       "week": "Week 10",
